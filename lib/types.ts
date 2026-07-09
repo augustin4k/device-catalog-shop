@@ -25,7 +25,7 @@ export const CatalogQuerySchema = z.object({
   minPrice: z.coerce.number().min(0).optional().default(0),
   maxPrice: z.coerce.number().min(0).optional().default(Infinity),
   sortBy: z
-    .enum(['price_asc', 'price_desc', 'name'])
+    .enum(['price_asc', 'price_desc', 'brand'])
     .optional()
     .default('price_asc'),
 });

@@ -31,7 +31,7 @@ export default defineEventHandler((event) => {
 
     if (sortBy === 'price_asc') filtered.sort((a, b) => a.priceMDL - b.priceMDL);
     if (sortBy === 'price_desc') filtered.sort((a, b) => b.priceMDL - a.priceMDL);
-    if (sortBy === 'name') filtered.sort((a, b) => a.brand.localeCompare(b.brand) || a.model.localeCompare(b.model));
+    if (sortBy === 'brand') filtered.sort((a, b) => a.brand.localeCompare(b.brand) || a.model.localeCompare(b.model));
 
     const totalItems = filtered.length;
     const totalPages = Math.ceil(totalItems / limit);
